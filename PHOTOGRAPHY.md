@@ -27,3 +27,4 @@ All source photographs were selected from [Pexels](https://www.pexels.com/licens
 | apron | [Painted paths and loading bays at an industrial site](https://www.pexels.com/photo/aerial-view-of-industrial-loading-dock-area-35501715/) |
 | mirror | [Driver’s mirror on a truck at dusk](https://www.pexels.com/photo/white-semi-truck-driving-at-dusk-on-highway-40650628/) |
 | curve | [Overhead view of trucks navigating a wooded bend](https://www.pexels.com/photo/aerial-footage-of-trucks-on-a-curved-road-in-a-dark-landscape-18612459/) |
+| goods | [Packaged retail products on distribution center shelves](https://www.pexels.com/photo/boxes-on-shelves-inside-a-warehouse-5156696/) |

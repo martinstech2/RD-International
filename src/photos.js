@@ -23,4 +23,5 @@ export const photos = {
   apron: [1070, 803, false, "Painted paths and loading bays at an industrial site"],
   mirror: [1120, 747, false, "Driver’s mirror on a truck at dusk"],
   curve: [800, 1200, false, "Overhead view of trucks navigating a wooded bend"],
+  goods: [880, 1320, false, "Packaged retail products on distribution center shelves"],
 }

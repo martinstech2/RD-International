@@ -28,6 +28,13 @@ export function photo(name, { priority = false, sizes = '100vw', deferred = fals
   const url = '/images/' + name
   const set = small ? `srcset="${url}-sm.webp 800w, ${url}.webp ${w}w" sizes="${sizes}"` : ''
   const tag = `<img class="photo image-${name}" ${set} src="${url}.webp" alt="${alt}" width="${w}" height="${h}" ${priority ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`
+  if (name === 'highway') {
+    return `<picture>
+      <source media="(max-width:520px)" srcset="/images/highway-mobile.webp">
+      <source media="(min-width:1001px) and (max-width:1540px) and (max-resolution:1.2dppx)" srcset="/images/highway-md.webp">
+      ${tag}
+    </picture>`
+  }
   return deferred ? '<template>' + tag + '</template>' : tag
 }
 

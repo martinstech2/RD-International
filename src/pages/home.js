@@ -46,7 +46,7 @@ function services() {
       <div>${label('What we do')}<h2>Our services<span class="accent">.</span></h2></div>
       <p>We bring two decisions together. Which assets are ready for the work ahead, and who can move the freight when it’s ready?</p>
     </div>
-    <div class="divisions">${divisions.map(([title,img,url,body,glyph],i)=>`<a href="${url}" data-reveal class="division">
+    <div class="divisions">${divisions.map(([title,img,url,body,glyph])=>`<a href="${url}" data-reveal class="division">
       <div class="division-image">${photo(img,{sizes:'(min-width: 800px) 45vw, 100vw'})}<span class="division-symbol">${icon(glyph,29)}</span></div>
       <div class="division-head"><h3>${title}</h3><span class="round">${icon('diagonal',24)}</span></div><p>${body}</p>
     </a>`).join('')}</div>

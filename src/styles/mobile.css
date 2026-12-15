@@ -71,7 +71,7 @@
  .home-services{padding-top:56px}
  .division-symbol{width:48px;height:48px;inset:16px auto auto 16px}
  .process .text-link,.industry-feature .text-link{margin-top:24px}
- .steps summary{font-size:21px;gap:14px;padding:21px 0}
+ .steps summary{font-size:21px;gap:14px;padding:21px 6px 21px 0}
  .steps p{margin-left:29px}
  .sector-photos{min-height:0;height:72vw;max-height:395px}
  .choices{margin-top:26px}
@@ -109,4 +109,11 @@
  .progress{width:48px}
  .foot-grid>div{font-size:13px}
  .division h3{font-size:24px}
+}
+@media(max-width:760px){
+ .inner-hero::after{background:linear-gradient(180deg,#031522b8,rgba(3,18,30,.5) 33%,rgba(3,18,30,.86))}
+}
+@media(min-width:521px) and (max-width:760px){
+ .scene .image-highway{object-position:82% 0}
+ .hero::after{background:linear-gradient(180deg,#04141ed9,rgba(4,17,26,.35) 19%,rgba(4,17,26,.64) 40%,#04111acc)}
 }

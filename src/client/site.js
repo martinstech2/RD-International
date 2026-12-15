@@ -18,13 +18,19 @@ toggle.addEventListener('click',()=>{
   mobileNav(!expanded(toggle))
   if (expanded(toggle)) $('.primary-nav a').focus()
 })
-services.addEventListener('click',()=>set(services,!expanded(services)))
+let openedByHover = false
+services.addEventListener('click',event=>{
+  clearTimeout(closeTimer)
+  const pin = event.detail > 0 && !mobile.matches && openedByHover
+  set(services,pin || !expanded(services))
+  openedByHover = false
+})
 mobile.addEventListener('change',()=>mobileNav(false))
 let closeTimer
 dropdown.addEventListener('pointerenter',e=>{
   if (mobile.matches || e.pointerType !== 'mouse') return
   clearTimeout(closeTimer)
-  closeTimer = setTimeout(()=>set(services,true),130)
+  closeTimer = setTimeout(()=>{ if(!expanded(services)) { openedByHover=true; set(services,true) } },130)
 })
 services.addEventListener('pointerdown',()=>clearTimeout(closeTimer))
 dropdown.addEventListener('pointerleave',()=>{
@@ -92,7 +98,7 @@ if ($('.hero')) {
   $('.next').addEventListener('click',()=>step(1))
   const chooseSector = gallery('.sector-image')
   all('.choices details').forEach((item,i)=>{
-    item.addEventListener('toggle',()=>{ if (item.open) chooseSector(i) })
+    item.addEventListener('toggle',()=>{ if (item.open && !all('.sector-image')[i].classList.contains('current')) chooseSector(i) })
   })
 }
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -103,5 +109,5 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
       io.unobserve(entry.target)
     })
   },{rootMargin:'0px 0px 40px'})
-  all('[data-reveal]').filter(el=>el.getBoundingClientRect().top > innerHeight).forEach(el=>io.observe(el))
+  requestAnimationFrame(()=>all('[data-reveal]').forEach(el=>io.observe(el)))
 }

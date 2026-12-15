@@ -72,6 +72,7 @@ export function document(page, config, assets) {
 <meta property="og:url" content="${url}"><meta property="og:image" content="${share}">
 <meta property="og:image:alt" content="${photos[image][3]}">
 <meta name="twitter:card" content="summary_large_image">
+${path==='/' ? '<link rel="preload" href="/images/highway-mobile.webp" as="image" media="(max-width:520px)" fetchpriority="high">' : ''}
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/instrument-sans.woff2">
 <link rel="stylesheet" href="${assets.styles}">
 <script type="application/ld+json">${json}</script>

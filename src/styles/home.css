@@ -63,3 +63,6 @@ details[open] p{animation:enter .45s var(--ease)}
 .part-links p{max-width:470px;margin:14px 0 28px}
 .part-links>div{display:flex;flex-direction:column;align-items:start}
 .part-links .btn{margin-top:auto}
+/* The rotated control needs a little room on either side. */
+summary{padding-right:6px}
+.scene picture{display:block;width:100%;height:100%}
